@@ -1,6 +1,6 @@
 # Windows Desktop
 
-WavSnap Desktop currently supports Windows x86_64. Download installers only from the [latest official WavSnap release](https://github.com/ramca-cyber/wavsnap-releases/releases/latest).
+WavSnap Desktop currently supports Windows x86_64. Download installers only from the [official Windows download page](https://wavsnap.com/download).
 
 ## Choose an installer
 
@@ -25,7 +25,7 @@ Help includes a two-track release-pack example. Save a pipeline, review audio bi
 
 ## Update
 
-Download the newer installer from the latest release and install it over the existing application. Project and workspace storage are separate from application installation files, but exporting important projects as `.wavsnap` archives before an upgrade remains good practice.
+Download the newer installer from the Windows download page and install it over the existing application. Project and workspace storage are separate from application installation files, but exporting important projects as `.wavsnap` archives before an upgrade remains good practice.
 
 Automatic in-place updating will be documented here only after its signed updater channel is enabled. Until then, GitHub Releases is the update source of record.
 
