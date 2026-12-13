@@ -9,7 +9,7 @@ For a guided comparison of every edition, visit [wavsnap.com/download](https://w
 | Edition | Best for | Install or open | Updates |
 | --- | --- | --- | --- |
 | Hosted Web | Editing and foreground exports in your browser | [Open the current hosted release](https://wavsnap.com/editor) | Updated centrally after release verification |
-| Windows Desktop | Local projects, reusable pipelines, export queues and native rendering | [Download the latest Windows release](https://github.com/ramca-cyber/wavsnap-releases/releases/latest) | Install the newer release over the existing application |
+| Windows Desktop | Local projects, reusable pipelines, export queues and native rendering | [Download WavSnap for Windows](https://wavsnap.com/download) | Install the newer release over the existing application |
 
 All editions use the portable `.wavsnap` project format. Each environment keeps projects and rendered outputs in storage appropriate to that environment.
 
@@ -19,7 +19,7 @@ No installation is required. Keep the editor tab open during exports. Windows pr
 
 ### Windows Desktop
 
-The latest release page provides the supported Windows x86_64 installers:
+The [Windows download page](https://wavsnap.com/download) links to the current Windows x86_64 installers. Web-only patches may have a newer product version without new Windows installers:
 
 - `WavSnap-<version>-x64-setup.exe` — normal interactive installer
 - `WavSnap-<version>-x64.msi` — MSI installer for managed environments
